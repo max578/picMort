@@ -1,3 +1,8 @@
+# picMort (development version)
+
+* Attaching the package prints a message: this is a development release, all
+  exports are experimental, and it is not on CRAN.
+
 # picMort 0.1.1 (2026-05-17)
 
 ## Patch — post-release audit fixes

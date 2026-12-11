@@ -1,6 +1,6 @@
 Package: picMort
 Title: Reproducible Pediatric ICU Mortality Benchmark on PIC V1.1.0
-Version: 0.1.1
+Version: 0.1.1.9000
 Authors@R: c(
     person("Max", "Moldovan", email = "max.moldovan@adelaide.edu.au",
            role = c("aut", "cre"),
